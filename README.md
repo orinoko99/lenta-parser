@@ -52,4 +52,4 @@ python lenta_news.py
 Максимальное время ожидания ответа от url (сек).
 
 ## Пример использования 
-python lenta_news.py -s 2026/03/21 -e 2025/03/01 -m json -p "D:\_MY_SOFT\_PythonProj\book_lessons\news_parser\news" -r 1 -t 60
+python lenta_news.py -s 2026/03/21 -e 2025/03/01 -m json -p "D:\PythonProj\book_lessons\news_parser\news" -r 1 -t 60
